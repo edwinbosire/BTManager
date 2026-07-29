@@ -1,0 +1,5 @@
+.DS_Store
+DerivedData/
+work/
+*.xcuserstate
+xcuserdata/
